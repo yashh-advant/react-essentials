@@ -1,0 +1,13 @@
+import React from 'react'
+
+function TabButton({children,isSelected,...props}) {
+    // console.log(isSelected);
+    
+  return (
+    <li>
+        <button className={isSelected ? 'active' : null}  {...props}>{children}</button>
+    </li>
+  )
+}
+
+export default TabButton;
